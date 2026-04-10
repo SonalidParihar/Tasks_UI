@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gradient Cards</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  background: #3b2045;
+}
+
+/* container */
+
+.container{
+  display:flex;
+  flex-wrap:wrap;        /* allows cards to go to next row */
+  justify-content:center;
+  gap: 237px 31px;
+  padding:40px;
+}
+.card{
+  --grad1:#fcd47c;
+  --grad2:#f9a29e;
+  --grad3:#f57e9f;
+  --grad4:#f866b4;
+  --grad5:#f33ebe;
+  --top-color:var( --grad1);
+  --innergrad:#E3AB86;
+  --bottomgrad:#F85FDF;
+  width:260px;
+  
+}
+
+.card{
+  flex: 1 1 260px;   /* responsive base */
+  max-width:300px;
+  position:relative;
+}
+/* top shapes */
+.top{
+  display:flex;
+  justify-content:left;
+  align-items:flex-end;
+}
+
+/* left */
+.top1{
+  width:70px;
+  height:70px;
+  background:  var(--grad1);
+  border-top-right-radius: 63%;
+  border-top-left-radius: 17%;
+}
+
+/* bigger middle circle */
+.top2{
+  width:100px;
+  height:100px;
+  /* background: black; */
+  border-radius:50%;
+  margin-top:80px;
+  /* overlap nicely */
+  /* margin: 0 -20px; */
+}
+
+/* right */
+.top3{
+  width:70px;
+  height:70px;
+  background:  var(--grad1);
+  border-top-left-radius: 63%;
+  border-top-right-radius: 17%;
+}
+
+.card{
+  width:260px;
+  position:relative;
+}
+
+
+/* rectangle */
+ .rectangle{
+  height:284px;
+  width:240px;
+  background: linear-gradient(180deg,var(--grad1),var(--grad2),var(--grad3),var(--grad4),var(--grad5));
+  border-bottom-left-radius: 49%;
+  border-bottom-right-radius: 49%;
+  /* pull up to connect */
+  margin-top:-2px;
+}
+/* main rectangle  */
+
+
+/* base edges */
+
+/* first strip (light shadow) */
+.edge1{
+  position: absolute;
+  background:#291c37;
+  bottom: -179%;
+  z-index:-1;
+}
+
+/* second strip (deep shadow) */
+.edge2{
+  position: absolute;
+  bottom: -166%;
+  z-index:0;
+  background:white;
+} 
+.edge3{
+  position: absolute;
+  bottom:-290px;
+  z-index: 0;
+  background: var(--bottomgrad);
+}
+.edge4{
+  position: absolute;
+  margin-top:-2px;
+  background: linear-gradient(180deg,var(--grad1) 0%,var(--grad2) 30%,var(--grad3) 60%,var(--grad4) 100%,var(--grad5));
+  
+}
+
+
+
+
+.r2{
+  background: white;
+  z-index:0;
+  margin-top:-2px;
+}
+
+.img{
+  position: absolute;
+  margin-top:300px;
+  width:13%;
+  left:50%;
+}
+.semi-circle {
+  width: 100px;
+  height: 90px; /* Height is half of width */
+  
+}
+.c1{
+  background-color: white;
+  transform: rotate(180deg);
+  position: absolute;
+  top: 137px;
+  z-index:2;
+  clip-path: ellipse(50% 53% at 50% 66%);
+}
+.c2{
+  background-color:var(--innergrad);
+  transform: rotate(180deg);
+  position: absolute;
+  top: 146px;
+  z-index:1;
+  clip-path: ellipse(50% 53% at 50% 66%);
+}
+.c3{
+  background-color: #3b2045;
+  transform: rotate(180deg);
+  position: absolute;
+  top: 133px;
+  z-index:3;
+  clip-path: ellipse(50% 53% at 50% 66%);
+}
+
+h3{
+  margin-top: 63px;
+  text-align: center;
+  color: white;
+  text-transform: capitalize;
+}
+p{
+  font-size: 15px;
+  line-height: 1.2;
+  text-align: center;
+  color: white;
+  padding:20px;
+}
+img{
+  width: 122px;
+  z-index: 4;
+  position: absolute;
+  left: 59px;
+  top: 52px;
+}
+
+.card.pink{
+  --grad1: #EB40E4;
+  --grad2:#CF53EB;
+  --grad3:#BE5CEE;
+  --grad4:#A269F4;
+  --grad5:#9871F3;
+  --innergrad:#C64ED5;
+  --bottomgrad:#8A7FF5;
+  --top-color:var(--grad1);
+
+}
+.card.green{
+  --grad1:#43EB8B;
+  --grad2:#71B5BE;
+  --grad3:#8D9CC5;
+  --grad4: #958EE4;
+  --innergrad:#58BE97;
+  --bottomgrad:#B37CFB;
+  --top-color:var(--grad1);
+
+}
+
+</style>
+</head>
+
+<body>
+<div class="container">
+  <div class="card pink">
+  <div class="top">
+    <div class="top1"></div>
+    <div class="top2">
+      <div class="semi-circle c1"> </div>
+      <img src="globe.png" alt="globe1">
+      <div class="semi-circle c2"></div>
+      <div class="semi-circle c3"></div>
+    </div>
+    <div class="top3"></div>
+  </div>
+    <div class="rectangle edge1"></div>
+    <div class="rectangle edge2"></div>
+    <div class="rectangle edge3"></div>
+    <div class="rectangle edge4"> 
+      <h3>Card one</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corrupti repellendus 
+        porro necessitatibus laborum, hic rem eligendi repudiandae fugiat ipsum? 
+        Qui porro 
+        </p>
+        </div>
+  </div>
+  <div class="card">
+    <div class="top">
+      <div class="top1"></div>
+      <div class="top2">
+        <div class="semi-circle c1"> </div>
+        <img src="gem.png" alt="diamond logo">
+        <div class="semi-circle c2"></div>
+        <div class="semi-circle c3"></div>
+      </div>
+      <div class="top3"></div>
+    </div>
+      <div class="rectangle edge1"></div>
+      <div class="rectangle edge2"></div>
+      <div class="rectangle edge3"></div>
+      <div class="rectangle edge4"> 
+        <h3>card two</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corrupti repellendus 
+          porro necessitatibus laborum, hic rem eligendi repudiandae fugiat ipsum? 
+          Qui porro 
+          </p>
+          </div>
+    </div>
+    <div class="card green">
+      <div class="top">
+        <div class="top1"></div>
+        <div class="top2">
+          <div class="semi-circle c1"> </div>
+          <img src="rocket.png" alt="rocket logo">
+          <i class="fa-solid fa-rocket"></i>
+          <div class="semi-circle c2"></div>
+          <div class="semi-circle c3"></div>
+        </div>
+        <div class="top3"></div>
+      </div>
+        <div class="rectangle edge1"></div>
+        <div class="rectangle edge2"></div>
+        <div class="rectangle edge3"></div>
+        <div class="rectangle edge4"> 
+          <h3>card three</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corrupti repellendus 
+            porro necessitatibus laborum, hic rem eligendi repudiandae fugiat ipsum? 
+            Qui porro
+            </p>
+            </div>
+      </div>
+</div>
+
+</body>
+</html>

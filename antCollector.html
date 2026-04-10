@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #FF89A9, #ff758c,#FF38C9);
+}
+
+/* CARD */
+.card {
+  width: 300px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* TOP IMAGE */
+.card-top {
+  height: 140px;
+  background: url(one.jpg) center/cover;
+  /* border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px; */
+  
+}
+
+/* AVATAR */
+.avatar {
+  width: 90px;
+  height: 90px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  
+}
+.avatar img{
+  width:100%;
+  height:auto;
+}
+img{
+  border-radius: 50%;
+}
+
+/* THREE DOT MENU */
+.menu {
+  position: absolute;
+  right: 15px;
+  top: 160px;
+  font-size: 20px;
+  color: #888;
+}
+
+/* CONTENT */
+.content {
+  padding: 60px 20px 20px;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #444;
+}
+
+.role {
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 5px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.stat h3 {
+  color: #1e90ff;
+  font-size: 22px;
+}
+
+.stat p {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* BUTTON */
+.btn {
+  background: #ffd400;
+  border: none;
+  padding: 12px;
+  width: 80%;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffc400;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="card-top"></div>
+
+  <div class="avatar"><img src="svg_imagsss.png" alt="ant collector"></div>
+  
+  <div class="menu">⋮</div>
+
+  <div class="content">
+    <div class="name">Morgan Sweeney</div>
+    <div class="role">Ant Collector</div>
+
+    <div class="stats">
+      <div class="stat">
+        <h3>12</h3>
+        <p>Followers</p>
+      </div>
+      <div class="stat">
+        <h3>1000</h3>
+        <p>Following</p>
+      </div>
+    </div>
+
+    <button class="btn">Follow</button>
+  </div>
+
+</div>
+
+</body>
+</html>

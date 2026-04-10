@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>Cards UI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f3f3f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Card */
+.card {
+  width: 220px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  position: relative;
+}
+
+/* Top curved section */
+.card .top {
+  height:200px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+   border-bottom-right-radius: 135px;
+ 
+  clip-path:polygon(0% 0%,100% 0%, 100% 100% ,0% 100%);
+  /* clip-path: polygon(100% 0, 1% 0%, 0 75%, 41% 67%, 72% 56%, 100% 43%); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index:1;
+  border:2px solid white;
+  
+}
+.card .top::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  bottom: -4%;
+  right: -31px;
+  width: 375px;
+  height: 697px;
+  background: radial-gradient(circle, transparent 40%, #fff 28%);
+}
+
+.top.code::before  {
+  content: '';
+  width: 55px;
+  height: 99px;
+  top: 27%;
+  left: 7px;
+  position: absolute;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 15px;
+  background: linear-gradient(25deg, #F89C17,#F09D1D);
+  z-index: 3;
+
+}
+.top.css::before  {
+  content: '';
+  width: 55px;
+  height: 99px;
+  top: 27%;
+  left: 7px;
+  position: absolute;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 15px;
+  background: linear-gradient(35deg,#CE00FF,#C401FF);
+  z-index: 3;
+
+}
+.top.html::before  {
+  content: '';
+  width: 55px;
+  height: 99px;
+  top: 27%;
+  left: 7px;
+  position: absolute;
+  /* border-top-right-radius: 50px; */
+  border-bottom-right-radius: 15px;
+  background: linear-gradient(35deg, #93A4E4,#8F9EE2,#8694DE);
+  z-index: 3;
+
+}
+.top.js::before  {
+  content: '';
+  width: 55px;
+  height: 99px;
+  top: 27%;
+  left: 7px;
+  position: absolute;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 15px;
+  background: linear-gradient(35deg,#2DD97F,#29D080);
+  z-index: 3;
+
+}
+
+.top {
+ margin:5px;
+}
+
+/* Icon */
+.icon {
+  font-size: 50px;
+  color: white;
+}
+
+/* Title */
+.card h3 {
+  margin-top: 20px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+/* Text */
+.card p {
+  font-size: 12px;
+  padding: 10px 50px;
+  color: #777;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 6px 24px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+  margin-top: 10px;
+}
+.btn.js{
+  display: inline-block;
+  padding: 6px 36px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+  margin-top: 10px;
+}
+/* div.top.css{
+  z-index:-1;
+  background: ;
+  clip-path:polygon(0% 0%, 100% 0%, 100% 90%,0% 100%);
+} */
+
+/* Individual Colors */
+.code { 
+  background: linear-gradient(35deg, #F89C17,#F09D1D,#F45C11,#F03D14); }
+.css { background: linear-gradient(35deg,#CE00FF,#C401FF,#A900FD,#8F00FF); }
+.html { background: linear-gradient(35deg, #A0B4E8,#8795E0,#7B74B8, #5347A9); }
+.js { background: linear-gradient(35deg,#33E67E,#29D080,#22C085,#1CB388); }
+
+.btn.code { background: linear-gradient(90deg, #F89C17,#F09D1D,#F45C11,#F03D14); }
+.btn.css { background: linear-gradient(90deg,#CE00FF,#C401FF,#A900FD,#8F00FF); }
+.btn.html {  background: linear-gradient(90deg, #A0B4E8,#8795E0,#7B74B8, #5347A9); }
+.btn.js { background: linear-gradient(90deg,#33E67E,#29D080,#22C085,#1CB388); }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Card 1 -->
+  <div class="card">
+    <div class="top code">
+      <div class="icon"><i class="fa-sharp fa-solid fa-code"></i></div>
+    </div>
+    <h3>TITLE</h3>
+    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="btn code">CODE</div>
+  </div>
+  
+  <!-- Card 2 -->
+  <div class="card">
+    <div class="top css">
+      <div class="icon"><i class="fa-brands fa-css3-alt"></i></div>
+    </div>
+    <h3>TITLE</h3>
+    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="btn css">CSS3</div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card">
+    <div class="top html">
+      <div class="icon"><i class="fa-brands fa-html5"></i></div>
+    </div>
+    <h3>TITLE</h3>
+    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="btn html">HTML5</div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="card">
+    <div class="top js">
+      <div class="icon"><i class="fa-brands fa-square-js"></i></div>
+    </div>
+    <h3>TITLE</h3>
+    <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="btn js">JS</div>
+  </div>
+</div>
+
+</body>
+</html>

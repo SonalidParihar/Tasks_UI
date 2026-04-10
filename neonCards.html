@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>Neon Cards</title>
+
+<style>
+*{
+  margin:0 auto;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:auto;
+  display:flex;
+  flex-wrap: wrap;
+  justify-content:center;
+  align-items:center;
+  background: #272727;
+}
+
+/* Container */
+.container{
+  display:flex;
+  gap:40px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.card{
+  width:260px;
+  height:340px;
+  padding:30px 20px;
+  border-radius:20px;
+  position:relative;
+  text-align:center;
+  color:#fff;
+  border-top-left-radius: 57px;
+}
+ /* .icon::before{
+  content:'';
+  position:absolute;
+  width:80px;
+  height:80px;
+  background:#1a1a1a;
+  border-bottom-left-radius:30px;
+  bottom:50px;
+  left:0px;
+}  */
+
+.card::after{
+  content:'';
+  position:absolute;
+  width: 80px;
+  height: 80px;
+  background:#272727;
+  border-top-left-radius: 20px;
+  top:0px;
+  left:107px;
+} 
+
+.pink::before{
+  content:'';
+  position:absolute;
+  width:50px;
+  height: 50px;
+  background: #ff2d75;
+  border-top-left-radius: 30px;
+  top:-3px;
+  left:90px;
+} 
+.green::before{
+  content:'';
+  position:absolute;
+  width:50px;
+  height: 50px;
+  background: #8aff00;
+  border-top-left-radius: 20px;
+  top:-5px;
+  left:100px;
+
+} 
+.blue::before{
+  content:'';
+  position:absolute;
+  width:50px;
+  height: 50px;
+  background: #2196f3;
+  border-top-left-radius: 5px;
+  top:-3px;
+  left:100px;
+} 
+
+
+/* Neon borders */
+.card.blue{ border:7px solid #2196f3; }
+.card.pink{ border:7px solid #ff2d75; }
+.card.green{ border:7px solid #8aff00; }
+
+/* Top curved shape */
+.icon-box{
+  position:absolute;
+  top:-3px;
+  left:-3px;
+  width:110px;
+  height:110px;
+  border-bottom-right-radius:80px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+.blue .icon-box{
+  border: 7px solid #2196f3;
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 50px;
+ }
+.pink .icon-box{
+  position:absolute;
+  border: 53px solid #ff2d75; 
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 50px;
+}
+.green .icon-box{ 
+  border:7px solid #8aff00; 
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 50px;
+}
+
+
+/* .icon-box::before{
+  content:"";
+  position:absolute;
+  width:80px;
+  height:80px;
+  background:#1a1a1a;
+  border-bottom-left-radius:30px;
+  bottom:50px;
+  left:0px;
+}   */
+
+.icon-box::before{
+  content:"";
+  position:absolute;
+  width:80px;
+  height:50px;
+  background:#272727;
+  border-top-left-radius:20px;
+  bottom:-60px;
+  left:-08px;
+} 
+.icon-box::after{
+  content:"";
+  position:absolute;
+  width:40px;
+  height:50px;
+  background:#272727;
+  border-top-left-radius:20px;
+  bottom:-57px;
+  left:-4px;
+} 
+.blue .icon-box::before {
+  content:"";
+  position:absolute;
+  width:40px;
+  height:50px;
+  background:#2196f3;
+  border-top-left-radius:19px;
+  bottom:-52px;
+  left:-10px;
+}
+.green .icon-box::before {
+  content:"";
+  position:absolute;
+  width:40px;
+  height:50px;
+  background:#8aff00;
+  border-top-left-radius:19px;
+  bottom:-52px;
+  left:-9px;
+}
+
+.pink .icon-box::before {
+  content:"";
+  position:absolute;
+  width:40px;
+  height:50px;
+  background:#ff2d75;
+  border-top-left-radius:20px;
+  bottom: -94px;
+  left: -57px;
+}
+.pink .icon-box::after {
+  content:"";
+  position:absolute;
+  width:40px;
+  height:50px;
+  background:#272727;
+  border-top-left-radius:20px;
+  bottom:-103px;
+  left:-50px;
+}
+
+/* Icon */
+.icon{
+  font-size:50px;
+}
+
+/* Content */
+.card h3{
+  margin-top:100px;
+  letter-spacing:1px;
+}
+
+.card p{
+  font-size:13px;
+  margin:15px 0;
+  color:#bbb;
+}
+
+/* Button */
+.btn{
+  display:inline-block;
+  padding:10px 20px;
+  border-radius:25px;
+  font-size:12px;
+  font-weight:600;
+}
+
+/* Button colors */
+.blue .btn{ background:#2196f3; }
+.pink .btn{ background:#ff2d75; }
+.green .btn{ background:#8aff00; color:#fff; }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Card 1 -->
+  <div class="card blue">
+    <div class="icon-box">
+      <div class="icon"><i class="fa-solid fa-pen-ruler"></i></div>
+    </div>
+    <h3>DESIGN</h3>
+    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="btn">READ MORE</div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card pink">
+    <div class="icon-box">
+      <div class="icon"><i class="fa-solid fa-code"></i></div>
+    </div>
+    <h3>DEVELOPMENT</h3>
+    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="btn">READ MORE</div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card green">
+    <div class="icon-box">
+      <div class="icon"><i class="fa-solid fa-rocket"></i></div>
+    </div>
+    <h3>LAUCH</h3>
+    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+    <div class="btn">READ MORE</div>
+  </div>
+
+</div>
+
+</body>
+</html>

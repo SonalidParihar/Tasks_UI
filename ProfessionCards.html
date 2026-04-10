@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<title>Cards UI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #212121;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  gap: 30px;
+}
+
+/* CARD */
+.card {
+  width: 320px;
+  background: #1b1b1d;
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+}
+
+/* IMAGE */
+.card-img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+
+  /* 🔥 DIAGONAL CUT */
+
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 80%);
+}
+
+/* AVATAR */
+.avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  /* border: 4px solid #1b1b1d; */
+  position: absolute;
+  top: 140px;
+  left: 25px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.content {
+  padding: 60px 25px 25px;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.role {
+  font-size: 13px;
+  color: #4e6a9b;
+  margin: 5px 0 15px;
+}
+
+.desc {
+  font-size: 13px;
+  color: #ccc;
+  line-height: 1.7;
+  font-weight: bold;
+  text-justify: auto;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  font-size: 12px;
+  text-align: center;
+  cursor: pointer;
+  /* border-radius: 3px; */
+  letter-spacing: 1px;
+}
+
+/* OUTLINE BUTTON */
+.follow {
+  border: 1px solid #395467;
+  color: #395467;
+}
+
+/* FILLED BUTTON */
+.info {
+  border: 1px solid white;
+  color: white;
+}
+
+/* HOVER */
+.btn:hover {
+  opacity: 0.85;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+  <!-- CARD 1 -->
+  <div class="card">
+    <img class="card-img" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="road image1">
+    <img class="avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="testimonial image1">
+
+    <div class="content">
+      <div class="name">Hans Down</div>
+      <div class="role">Engineer</div>
+      <div class="desc">
+        I’m looking for something that can deliver a 50-pound payload of snow on a small feminine target. Can you suggest something? Hello...?
+      </div>
+      <div class="buttons">
+        <div class="btn follow">FOLLOW</div>
+        <div class="btn info">MORE INFO</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card">
+    <img class="card-img" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="road image2">
+    <img class="avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="testimonial image2">
+
+    <div class="content">
+      <div class="name">Wisteria Widget</div>
+      <div class="role">Photographer</div>
+      <div class="desc">
+        Calvin: I'm a genius, but I'm a misunderstood genius. Hobbes: What's misunderstood about you? Calvin: Nobody thinks I'm a genius.
+      </div>
+      <div class="buttons">
+        <div class="btn follow">FOLLOW</div>
+        <div class="btn info">MORE INFO</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card">
+    <img class="card-img" src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" alt="road image3">
+    <img class="avatar" src="https://randomuser.me/api/portraits/men/65.jpg" alt="testimonial image3">
+
+    <div class="content">
+      <div class="name">Desmond Eagle</div>
+      <div class="role">Accountant</div>
+      <div class="desc">
+        If you want to stay dad you've got to polish your image. I think the image we need to create for you is "repentant but learning".
+      </div>
+      <div class="buttons">
+        <div class="btn follow">FOLLOW</div>
+        <div class="btn info">MORE INFO</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

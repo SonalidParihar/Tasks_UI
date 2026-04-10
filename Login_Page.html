@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagonal Auth UI</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#d3d7db;
+}
+
+/* Main card */
+.container{
+  width: 610px;
+  height:360px;
+  background:#fff;
+  display:flex;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+  position:relative;
+}
+
+/* Left diagonal */
+.left{
+  width:60%;
+  background:#0f9d58;
+  color:#fff;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  position:relative;
+  font-family:sans-serif;
+
+  /* Diagonal cut */
+  clip-path: polygon(0 0, 100% 0, 100% 0%, 0% 100%);
+}
+
+.left h2{
+  font-size:32px;
+  margin-top:-45%;
+  margin-left:10px;
+}
+
+
+.left p{
+  font-size:14px;
+  margin:20px 10px 20px 10px;
+  line-height:20px;
+}
+
+.signup{
+  border:1px solid #fff;
+  padding:10px 25px;
+  border-radius:25px;
+  background:transparent;
+  color:#fff;
+  cursor:pointer;
+  width: 32%;
+  margin-left:10px;
+}
+span{
+  color:red;
+}
+/* Right */
+.right{
+  flex:1;
+  padding:20px 35px 20px 0px;
+  margin-left: -30px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.right h2{
+  margin-bottom: 20px;
+  color: #444;
+  margin-top: 29px;
+}
+
+/* Inputs */
+.input-group{
+  margin-bottom:15px;
+}
+
+.input-group label{
+  font-size: 16px;
+  color:#555;
+}
+
+.input-group input{
+  width:100%;
+  padding:10px;
+  border-radius:20px;
+  border:1px solid #ddd;
+  margin-top:5px;
+}
+
+/* Button */
+.signin{
+  margin-top:0px;
+  padding:10px;
+  border-radius:20px;
+  border:1px solid #0f9d58;
+  background:transparent;
+  color:#0f9d58;
+  cursor:pointer;
+}
+
+/* Link */
+.forgot{
+  margin-top: 14px;
+  font-size:13px;
+  color:#0f9d58;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Left -->
+  <div class="left">
+    <h2>Welcome!</h2>
+    <p>Create your account.<br>For Free!</p>
+    <button class="signup">Sign Up</button>
+  </div>
+
+  <!-- Right -->
+  <div class="right">
+    <h2>Login</h2>
+
+    <div class="input-group">
+      <label>Username/Email address <span>*</span></label>
+      <input type="text" placeholder="Username or Email">
+    </div>
+
+    <div class="input-group">
+      <label>Password <span>*</span></label>
+      <input type="password" placeholder="Password">
+    </div>
+
+    <button class="signin">Sign In</button>
+
+    <div class="forgot">Forgot password?</div>
+  </div>
+
+</div>
+
+</body>
+</html>

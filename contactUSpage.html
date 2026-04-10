@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<title>Contact Us</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #1f2a35;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main Container */
+.container {
+  display: flex;
+  width: 900px;
+  height: 500px;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 45%;
+  /* display: flex;
+  flex-wrap: wrap; */
+  display:grid;
+  grid-template-columns: 150px 150px;
+  grid-template-rows: 164px 131px;
+  margin-top: 40px;
+  gap:16px;
+  z-index:1; 
+  margin-left:50px;
+  position:absolute;
+
+  /* flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 170px 170px;
+  grid-template-rows: 170px 150px;
+  margin-top: 35px;
+  gap: 10px;
+  z-index: 1;
+  margin-left: 150px; */
+}
+
+/* Cards */
+.card {
+  /* width: calc(50% - 8px); */
+  background: #f3f3f3;
+  padding: 25px;
+  text-align: center;
+  line-height: 13px;
+}
+
+.icon {
+  font-size: 36px;
+  color: #89D7E8;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 11px;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight:900;
+  
+}
+
+.card p {
+  font-size: 10px;
+  color: #000;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 55%;
+  height:400px;
+  background: #8AD8E4;
+  padding: 60px 50px 90px 80px;
+  color: white;
+  text-align: center;
+  position:relative;
+  left:35%;
+}
+
+.right h1 {
+  margin-bottom: 20px;
+  color:#000;
+ 
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: none;
+  outline: none;
+}
+
+textarea {
+  height: 100px;
+  resize: none;
+}
+
+button {
+  width: 120px;
+  padding: 10px;
+  border: 1px solid white;
+  background: transparent;
+  color: blue;
+  cursor: pointer;
+  margin:0 auto;
+}
+
+.card:last-child p{
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT CARDS -->
+  <div class="left">
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+      <h3>OUR MAIN OFFICE</h3>
+      <p>SoHo 94 Broadway St<br>New York, NY 1001</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-phone"></i></div>
+      <h3>PHONE NUMBER</h3>
+      <p>234-9876-5400<br>888-0123-4567 (Toll Free)</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-fax"></i></div>
+      <h3>FAX</h3>
+      <p>1-234-567-8900</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+      <h3>EMAIL</h3>
+      <p>hello@theme.com</p>
+    </div>
+
+  </div>
+
+  <!-- RIGHT FORM -->
+  <div class="right">
+    <h1>Contact Us</h1>
+
+    <form>
+      <input type="text" placeholder="Enter your Name" required>
+      <input type="email" placeholder="Enter a valid email address" required>
+      <textarea placeholder="Your message"></textarea>
+      <button type="submit">SUBMIT</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>

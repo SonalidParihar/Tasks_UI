@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<title>Contact UI Clone</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #E7FAF6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Background circle */
+body::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: #E7FAF6;
+  border-radius: 50%;
+  left: 80px;
+  top: 40%;
+  transform: translateY(-50%);
+  outline:70px solid #59B99D; 
+  z-index: 0;
+}
+
+/* Main card */
+.container {
+  width: 600px;
+  display: flex;
+  background: #E7FAF6;
+  border-radius: 15px;
+  overflow: hidden;
+  z-index: 1;
+ 
+}
+/* DOTS PATTERN */
+.container::after{
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 240px;
+  top:60%;
+  left:68.9%;
+  z-index: -1;
+  background-image: radial-gradient(#D0ECE5 27%, transparent 26%);
+  background-size: 20px 23px;
+  background-position: 0 0; 
+
+}
+
+.form-decoration {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: absolute;
+  z-index:1;
+  background:
+    linear-gradient(125deg,#58B89C,#52AA91,#4CA289,#4B9F87),
+    radial-gradient(circle, transparent 55%, #4CA289 56%);
+  
+}
+.c1{
+  top: 13px;
+  right: 39px;
+  z-index:0;
+}
+.c2{
+  scale: 1.7;
+  top: 128px;
+  right: -43px;
+}
+
+/* LEFT PANEL */
+.left {
+  width: 50%;
+  margin-top:0;
+  padding: 0px 20px 70px 28px;
+  background: #f9f9f9;
+}
+.left .circle{
+  position: absolute;
+  overflow: hidden;
+}
+
+.left h2 {
+  margin-bottom: 15px;
+  color: #5FBCA1;
+}
+
+.left p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.left p:nth-of-type(2) {
+  margin:30px 0px 0px 0px;
+}
+
+.info {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #59B99D;
+}
+.info i{
+
+  font-size: 20px;
+ 
+}
+
+.info span {
+  margin-right: 10px;
+}
+
+/* Social icons */
+.social {
+  margin-top: 7px;
+}
+
+.social span {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  background: #59B99D;
+  color: white;
+  text-align: center;
+  line-height: 35px;
+  margin-right: 10px;
+  border-radius: 5px;
+}
+
+/* RIGHT PANEL */
+.right {
+  width: 50%;
+  padding: 40px;
+  background: #59B99D;
+  color: white;
+  position: relative;
+  z-index:0;
+}
+
+/* Arrow shape */
+.right::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 50px;
+  border-width: 20px;
+  border-style: solid;
+  border-color: transparent #59B99D transparent transparent;
+}
+
+
+ .circle-wrapper{
+ width:100px;
+ height:50px;
+ transform: translate(123%,802%);
+ background-color: #CCEAE2;
+ clip-path: circle(50px at 50% 100%); /* cuts bottom half */
+ position:relative;
+ z-index:0;
+}
+
+.circle{
+  width: 100px;
+  height: 50px;
+  background-color: white;
+  clip-path: circle(43% at 50% 100%);
+}
+
+/* Form */
+.right h2 {
+  margin-bottom: 20px;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  z-index:2;
+}
+.form-container{
+  position: absolute;
+  z-index:2;
+}
+input, textarea {
+  margin-bottom: 15px;
+  padding: 12px 15px;
+  border-radius: 25px;
+  border: 1px solid rgba(255,255,255,0.6);
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+textarea {
+  border-radius: 15px;
+  height: 100px;
+  resize: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #e0e0e0;
+}
+
+/* Button */
+button {
+  width: 100px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: white;
+  color: #16a085;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .container {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  body::before {
+    display: none;
+  }
+
+  .right::before {
+    display: none;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT -->
+  <div class="left">
+    <div class="circle-wrapper">
+    <div class="circle">
+
+    </div>
+  </div>
+    <h2>Let's get in touch</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nihil temporibus beatae impedit aliquid quasi odio non esse!</p>
+
+    <div class="info"><span><i class="fa-regular fa-map"></i></span>92 Cherry Drive Uniondale, NY 11553</div>
+    <div class="info"><span><i class="fa-regular fa-envelope"></i></span>lorem@ipsum.com</div>
+    <div class="info"><span><i class="fa-solid fa-phone-volume"></i></span>123-456-789</div>
+
+
+
+    <p>Connect with us:</p>
+    <div class="social">
+      <span> <i class="fab fa-facebook-f"></i></span>
+      <span> <i class="fa-brands fa-twitter"></i></span>
+      <span> <i class="fa-brands fa-instagram"></i></span>
+      <span> <i class="fab fa-linkedin-in"></i></span>
+      
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+    <div class="form-decoration c1"></div>
+    <div class="form-decoration c2"></div>
+    <h2>Contact us</h2>
+
+    <form class="form-container">
+      <input type="text" placeholder="Username">
+      <input type="email" placeholder="Email">
+      <input type="tel" placeholder="Phone">
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>

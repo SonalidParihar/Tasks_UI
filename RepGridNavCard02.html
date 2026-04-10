@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <title>Document</title>
+
+<style>
+
+  *{
+    margin:0;
+    padding:0;
+    color:white;
+    box-sizing: border-box;
+    font-size:25px;
+    text-decoration: none;
+    list-style: none;
+    font-family:sans-serif;
+    letter-spacing: 2px;
+  }
+
+  nav {
+    background: linear-gradient(180deg,#12395c,#1A71BB,#1A8DE2,#209AF1);
+  }
+  nav .logo{
+    background-color: #08BDFC;
+    border-radius: 50%;
+    height:50px;
+    width:50px;
+    position:absolute;
+    top:20px;
+    left:20px;
+    display:grid;
+    place-items: center;
+    
+  }
+
+ 
+  .main{
+    padding-left: 90px;
+    background: linear-gradient(180deg,#12395c,#1A71BB,#1A8DE2,#209AF1);
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: left;
+ 
+  }
+   ul.dropdown li{
+    background-color:#209AF1 ;
+
+   }
+   
+  .menu{
+    /* border:2px solid black; */
+    padding:30px 30px;
+    color:white;
+    position: relative;
+   
+  }
+  /* ul.dropdown{
+    background-color: #1E86D7;
+    position:absolute;
+    top:100%;
+    left:0;
+    width:100%;
+    text-align: center;
+    padding-right: 50px;
+    padding-left:0;
+    border-radius: 10px;
+  } 
+  .dropdown li{
+    /* padding-left:0; 
+    text-align: left;
+    padding:10px 10px;
+    color:white;
+    background-color: #1E86D7;
+  } 
+  */
+  ul.dropdown{
+    background-color: #209AF1;
+    position:absolute;
+    top:95%;
+    left:0;
+    width:100%;
+    text-align: left;
+    padding-left:0;
+    border-radius: 5px;
+    font-size: 10px;
+    opacity: 0;
+  }
+
+  .menu:hover ul.dropdown {
+    opacity:1;
+    cursor:pointer;
+  }
+
+  .dropdown li{
+    padding: 13px 0px 13px 16px;
+    font-size:19px;
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-weight: 200;
+   
+  }
+  .dropdown li:hover {
+  background-color:#1E86D7;
+  }
+  
+  .ex img{
+    margin:200px;
+    width:50%;   
+  }
+  .logo{
+    /* border: 2px solid pink; */
+    order:0
+  }
+  .main{
+    /* border: 2px solid pink; */
+    
+  }
+  .fa-bars{
+    position: absolute;
+    top:25px;
+    right:20px;
+    /* border: 2px solid pink; */
+    display:none;
+  }
+
+@media (max-width:500px) {
+
+  
+  .menu{
+    background: linear-gradient(180deg,#12395c,#1A71BB,#1A8DE2,#209AF1);
+   
+  }
+
+  .fa-bars{
+    /* border: 2px solid pink; */
+    display:block;
+  }
+  li.menu{
+    display:none;
+  }
+
+  ul.main{
+    background:linear-gradient(180deg,#12395c,#1A71BB,#1A8DE2);
+    height:85px;
+    width:500px;
+  }
+  .fa-bars{
+    /* border: 2px solid pink; */
+    display:block;
+  }
+}
+</style>
+</head>
+<body>
+  <nav>
+
+    <div class="logo"></div>
+    <i class="fa-solid fa-bars"></i>
+    <ul class="main">
+      <li class="menu"><a href="#home">Home</a></li>
+      <li class="menu"><a href="#tutorials">Tutorials</a></li>
+      <li class="menu"><a href="#webtips">Webtips</a>
+        <ul class="dropdown">
+          <li> 
+            <a href="#react">React</a>
+          </li>
+          <li> 
+            <a href="#javaScript">JavaScript</a>
+          </li>
+          <li> 
+            <a href="#css"></a>CSS
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+ 
+ 
+</body>
+</html>

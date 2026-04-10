@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <title>AyushCard1 - Profile Cards</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #7EFFD4;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      padding: 40px 20px;
+    }
+
+    /* main container for all three cards */
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 24px;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    /* individual card styling - exact match to image */
+    .profile-card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      width: 280px;
+      padding: 24px 20px 28px 20px;
+      position:relative;
+      z-index:-1;
+      /* clip-path: polygon(0 0, 100% 0, 100% 48%, 0 48%); */
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .innerLay{
+      position:absolute;
+      top:0;
+      left:0;
+      height:270px;
+      width:inherit;
+      z-index:0;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      clip-path: polygon(0 0, 100% 0, 101% 48%, 0 48% ) ; 
+      background-color: #28E4A5;
+
+    }
+
+ 
+    .profile-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    /* avatar / profile icon */
+    .avatar {
+      width: 120px;
+      height: 120px;
+      background: linear-gradient(135deg, #e8c49a, #c9aa7b);
+      border-radius: 50%;
+      margin: 10px auto 16px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      /* background-color: white;
+      color:white; */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    .avatar img{
+            height: 100%;
+            width: 100%;
+            border-radius: 50%;
+            object-fit: contain;
+            object-fit: cover;
+            object-position: -25px -4px;
+            z-index: 1;
+            box-shadow: 0 0 0 5px #fff, 0 0 0 8px #2ecc71;
+
+            
+    }
+   
+    .profile-card:nth-child(2) .avatar img{
+      object-position: -40px -4px;
+    }
+    /* name styling */
+    .name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1a1a1a;
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    /* title / role */
+    .title {
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    /* star rating - exactly 5 stars */
+    .stars {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      margin-bottom: 20px;
+    }
+    .stars{
+      color:#28E5A5;
+    }
+
+    .star {
+      font-size: 18px;
+      color: #28E5A5;
+      letter-spacing: 2px;
+    }
+
+    /* button container - two buttons side by side */
+    .button-group {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 8px;
+    }
+
+    /* individual button styling */
+    .btn {
+      padding: 8px 20px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: none;
+      font-family: inherit;
+    }
+
+    .btn-about,  .btn-hire  {
+      background: #28E5A5;
+      color: white;
+      
+    }
+
+    
+    
+    .btn-hiring {
+      background: #7EFFD4;
+      color: white;
+      border: 1.5px solid #7EFFD4;
+    }
+
+    .btn-hiring:hover {
+      background: #7EFFD4;
+    }
+
+     
+  </style>
+</head>
+<body>
+  <div class="cards-container">
+    <!-- Card 1: Sara Soueidan -->
+    <div class="profile-card">
+      <div class="innerLay"></div>
+      <div class="avatar">
+        <img src='https://img.freepik.com/free-photo/woman-showing-ok-sign_23-2148990150.jpg?semt=ais_hybrid&w=740&q=80' alt="testimonial image1" >
+      </div>
+      <div class="name">Sara Soueidan</div>
+      <div class="title">Web Developer</div>
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <div class="button-group">
+        <button class="btn btn-about">About Me</button>
+        <button class="btn btn-hire">Hire Me</button>
+      </div>
+    </div>
+
+    <!-- Card 2: Abby Covert -->
+    <div class="profile-card">
+      <div class="innerLay"></div>
+      <div class="avatar">
+        <img src="https://media.istockphoto.com/id/1170953707/photo/smiling-black-man.jpg?s=612x612&w=0&k=20&c=lKqsRoMExYAnVtIw9fadM84rOPBhI_LVLCuRaBvstvo=" alt="testimonial image2">
+      </div>
+      <div class="name">Abby Covert</div>
+      <div class="title">Web Developer</div>
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <div class="button-group">
+        <button class="btn btn-about">About Me</button>
+        <button class="btn btn-hire">Hire Me</button>
+      </div>
+    </div>
+
+    <!-- Card 3: Ethan Marcotte -->
+    <div class="profile-card">
+      <div class="innerLay"></div>
+      <div class="avatar">
+        <img src='https://img.freepik.com/free-photo/pleased-handsome-male-customer-show-thumb-up-approval_176420-17945.jpg?semt=ais_hybrid&w=740&q=80' alt="testimonial image3">
+        
+      </div>
+      <div class="name">Ethan Marcotte</div>
+      <div class="title">Web Developer</div>
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        
+      </div>
+      <div class="button-group">
+        <button class="btn btn-about">About Me</button>
+        <button class="btn btn-hire">Hire Me</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

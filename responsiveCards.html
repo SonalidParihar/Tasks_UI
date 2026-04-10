@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <title>Document</title>
+
+<style>
+  *{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    background-color: #14121E; 
+    color:white;
+    font-family: sans-serif;
+    height:auto;
+  }
+  .container{
+    height:auto;
+    padding:50px
+  }
+  .container h1{
+   font-size: 80px;
+   margin-bottom: 40px;
+   text-transform: uppercase;
+   text-align: center;
+
+  }
+  .container h3{
+   font-size: 25px;
+   text-transform: uppercase;
+   text-align: center;
+   white-space: nowrap;
+  }
+
+  .destinations{
+    /* border:3px double greenyellow; */
+    display:grid;
+    grid-template-columns: repeat(auto-fit, 200px);
+    grid-template-rows: auto;
+    place-content: center;
+    padding-bottom: 20px;
+    gap:70px;
+   
+  }
+   .card{
+    height:auto;
+    width:200px;
+    font-size: 10px;
+    background-color: #1C1B29;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding-bottom:20px ;
+  
+  } 
+  .card >.img{
+    background-size: cover;
+    width:100%;
+    height:160px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    clip-path:polygon(0% 0%, 100% 0%, 100% 90%,0% 100%);
+  }
+  .card:hover {
+    cursor:pointer;
+    transform: scale(1.1);
+    /* box-shadow: 0 4px 8px 0 rgba(49, 48, 48, 0.2), 0 6px 20px 0 rgba(161, 160, 160, 0.39); */
+  }
+
+.image1{
+  background:
+    linear-gradient(rgba(184, 96, 244, 0.7), rgba(184, 96, 244, 0.7)),
+    url('https://i.natgeofe.com/n/a3da17ad-c5d4-47c0-b207-40b78611743a/weblasvegasgettyimages-642330128hr.jpg');
+}
+.image2{
+  background:
+    linear-gradient(rgba(132, 236, 225, 0.7), rgba(132, 236, 225, 0.7)),
+    url('https://image.stern.de/30480640/t/t9/v2/w1440/r1.7778/-/new-york-times-square.jpg');
+}
+.image3{
+  background:
+    linear-gradient(rgba(236, 148, 80, 0.7), rgba(236, 148, 80, 0.7)),
+    url('https://goway-cms-files.s3.ca-central-1.amazonaws.com/production/wordpress_images/Singapore-City-Skyline-at-Night_112003280.jpg');
+}
+
+  
+  .card h2,p{
+    background-color: #1C1B29;
+    padding:10px 15px 0 15px;
+  }
+ 
+  .card h2{
+    font-size:20px;
+    font-weight:500;
+    
+  }
+  .card p{
+    font-size:10px;
+    line-height: 1.5;
+    font-weight:400;
+    text-align: justify;
+    color:#939295;
+  }
+  img{
+    width:70%;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Resposive cards</h1>
+    <div class="destinations">
+      <div class="card">
+            <div class="img image1"></div>
+        <h2>Las Vegas</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit magni provident tempora labore reiciendis, accusantium quas dolorum? Repellat, quidem at dignissimos magni.  
+        </p>
+      </div>
+      <div class="card">
+        <div class="img image2"></div>
+        <h2>New York</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit magni provident tempora labore reiciendis, accusantium quas dolorum? Repellat, quidem at dignissimos magni.  
+          </p>
+      </div>
+      <div class="card">
+        <div class="img image3"> </div>
+        <h2>Singapore</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo dolore sunt quamlaborum molestiae adipisci corporis, quia exercitationem optio
+          </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

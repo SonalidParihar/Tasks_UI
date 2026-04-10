@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>Cashfly UI</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:
+    radial-gradient(circle at 0% 0%, #302291, transparent 70%),
+    radial-gradient(circle at 100% 0%, #9B57A7, transparent 50%),
+    radial-gradient(circle at 0% 100%, #AA65B5, transparent 80%),
+    radial-gradient(circle at 100% 100%, #221368, transparent 80%);
+    background-color: #2D1783;
+
+}
+
+/* Main container */
+.container{
+  width:1100px;
+  height:650px;
+  border-radius:20px;
+  padding:30px 40px;
+  position:relative;
+  overflow:hidden;
+  color:#fff;
+  background: linear-gradient(135deg,#3a0ca3,#4361ee,#ff6a88);
+ 
+  background:
+    radial-gradient(circle at 0% 0%, #BF5EA1, transparent 25%),
+    radial-gradient(circle at 85% 26%, #8D57AC, transparent 19%),
+    radial-gradient(circle at 0% 100%, #1A0E7A, transparent 51%),
+    radial-gradient(circle at 40% 40%, #493AA1, transparent -6%),
+    radial-gradient(circle at 25% 105%, #BF5EA1, transparent 10%),
+    radial-gradient(circle at 100% 100%, #1A0E7A, transparent 70%);
+
+    background-color: #4A3AA5;
+  box-shadow:0 20px 60px rgba(0,0,0,0.4);
+}
+
+
+  
+/* Navbar */
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-weight:600;
+  font-size:14px;
+  margin-left: 40px;
+}
+.logo img{
+  width:50px;
+  position: absolute;
+  transform: translate(-86%,-36%);
+
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  align-items:center;
+}
+
+.nav-links a{
+  color:#fff;
+  text-decoration:none;
+  font-size:14px;
+  opacity:0.9;
+}
+
+.signup{
+  border:2px solid rgba(255,255,255,0.5);
+  padding:8px 16px;
+  border-radius:20px;
+}
+
+/* Content */
+.content{
+  display:flex;
+  margin-top:50px;
+}
+
+/* Left */
+.left{
+  flex:1;
+  padding-left:55px;
+  position: relative;
+}
+
+.tag{
+  color:#8effa0;
+  font-size:12px;
+  margin-bottom:10px;
+}
+
+.left h1{
+  font-size:69px;
+  line-height:1;
+  margin-bottom: 16px;
+}
+
+.left p{
+  width:100%;
+  font-size:13px;
+  opacity:0.8;
+  max-width:400px;
+  margin-bottom:36px;
+  line-height:1.6;
+  text-align: justify;
+}
+
+
+.btn{
+  padding:12px 20px;
+  border-radius:25px;
+  border:none;
+  cursor:pointer;
+}
+.buttons{
+  position: absolute;
+  top: 100%;
+  left: 10%;
+}
+
+.primary{
+  background:#3C5DFF;
+  color:#fff;
+}
+
+.secondary {
+  background: transparent;
+  color: #fff;
+  border:none;
+  padding-left:15px;
+}
+
+.left > p:last-child {
+  position: absolute;
+  font-size:10px;
+  bottom: -170px;
+  left: 55px; /* align with your padding */
+}
+u{color:red;}
+/* Right (cards) */
+.right{
+  flex:1;
+  position:relative;
+}
+.right::after{
+  content:'';
+  height: 200px;
+  width: 200px;
+  background: pink;
+  border-radius: 50%;
+}
+
+/* Glass card */
+.card{
+  width:260px;
+  height:160px;
+  border-radius:10px;
+  padding:20px 15px 20px 15px;
+  position:absolute;
+  backdrop-filter: blur(5px);
+  background: rgba(255,255,255,0.19);
+  border: 1px solid rgba(250, 128, 114,0.5);
+  box-shadow:0 10px 30px rgba(0,0,0,0.09);
+  transform: rotate(-10deg);  
+  z-index:3;
+}
+
+
+.card1{
+  top: 46px;
+  left: 131px;
+  transform: rotate(13deg);
+  z-index:4;
+  scale:1.3;
+}
+.card2{
+  top: 57%;
+  transform: rotate(-22deg);
+  left: 28%;
+}
+
+.card h3{
+  font-size:14px;
+  margin-bottom:10px;
+}
+.number{
+  font-size:18px;
+  margin-top:25px;
+}
+/* card footer */
+.card-footer{
+  display:flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 29px;
+}
+.card-holder,
+.expiry{
+  display:flex;
+  flex-direction: column;
+}
+.card-holder .value{
+  margin-left:2px;
+}
+ .label{
+  font-size:8px;
+  opacity: 0.7;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.value{
+  font-size:15px;
+  opacity:0.99;
+}
+
+
+/* Glow circles */
+.circle{
+  position:absolute;
+  border-radius:50%;
+}
+ .c1{
+  width:150px;
+  height:150px;
+  background:linear-gradient(180deg,#7C79E2,#EE6D94);
+  position:relative;
+  filter:blur(2px);
+  transform: translate(440%,-37%);
+  z-index:1;
+}
+.c2{
+  width:550px;
+  height:550px;
+  background:linear-gradient(180deg,#7C79E2,#EE6D94);
+  position:relative;
+  transform: translate(135%,-88%);
+  z-index:2;
+}
+.c22{
+  width:620px;
+  height:620px;
+  border-radius:50%;
+  position:absolute;
+  top:89px;
+  right:-262px;
+  background:
+    radial-gradient(circle, transparent 70%, #CA67A0 71%, #C774AA 80%, #53429E 100%);
+}
+
+
+/* .c22{
+  width:620px;
+  height:620px;
+  border-radius:50%;
+  background: linear-gradient(to bottom,#CA67A0,#C774AA,#53429E );
+  mask:radial-gradient(circle, transparent 70%, black 10%);
+  z-index:2;
+  top: 89px;
+  right: -262px;
+  z-index:0;
+ 
+} */
+/* .c2::after{
+  content:'';
+  width:550px;
+  height:550px;
+  border-radius: 50%;
+  position:absolute;
+  transform: translate(-1%,0%);
+  scale:1.1;
+  outline: 4px solid pink;
+  outline-offset:5px;
+  z-index:0;
+} 
+*/
+
+.c3{
+  width:12px;
+  height:12px;
+  background: purple;
+  background:linear-gradient(135deg,#350e5f,#AD64B6); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  top: 97px;
+  right: 230px;
+  
+}
+.c4{
+  width:10px;
+  height:10px;
+  background: purple;
+  background:linear-gradient(135deg,#7C79E2,#EE6D94); 
+  top: 217px;
+  left: 45px;
+}
+
+.c5{
+  width:15px;
+  height:15px;
+  background: purple;
+  background:linear-gradient(180deg,#7C79E2,#EE6D94); 
+  top: 177px;
+  right: 441px;
+}
+.c6{
+  width:16px;
+  height:16px;
+  background: purple;
+  background:linear-gradient(45deg,#350e5f,#AD64B6); 
+  bottom: 181px;
+  right: 427px;
+}
+.c7{
+  width:80px;
+  height:80px;
+  background: purple;
+  background:linear-gradient(180deg,#7C79E2,#EE6D94); 
+  top: 134px;
+  right: 62px;
+  filter:blur(7px);
+  z-index:2;
+}
+/* .ring1{
+  width: 135px;
+  height: 135px;
+  border-radius: 50%;
+  position: absolute;
+  top: 58px;
+  left: -82px;
+  background: linear-gradient(to bottom, #FD5B7A,#FD5B7A, #3D188B,#1F0A8F);
+  /* This creates the hollow center 
+  -webkit-mask: radial-gradient(circle, transparent 50%, black 51%);
+   mask: radial-gradient(circle, transparent 50%, black 51%);
+} 
+*/
+
+.ring1{
+  width:135px;
+  height:135px;
+  border-radius:50%;
+  position:absolute;
+  top:58px;
+  left:-82px;
+  background: linear-gradient(to bottom, #FD5B7A, #3D188B, #1F0A8F);
+}
+
+.ring1::before{
+  content:'';
+  position:absolute;
+  inset:25px; /* controls thickness */
+  border-radius:50%;
+  background:#AD59A2; /* MUST match container bg */
+}
+/* 
+.ring2{
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  position: absolute;
+  top: 98px;
+  right: 334px;
+  background: linear-gradient(135deg,#7D77DF,#7D77DF,#F16199,#F16199);
+  -webkit-mask: radial-gradient(circle, transparent 32%, black 33%);
+  mask: radial-gradient(circle, transparent 32%, black 33%);
+} */
+
+
+.ring2{
+  width: 25px;
+  height: 25px;
+  top: 100px;
+  right: 312px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#7D77DF,#F16199);
+  position: absolute;
+}
+.ring2::before{
+  content:'';
+  position:absolute;
+  inset:7px;
+  background:#4A3AA5; /* match background */
+  border-radius:50%;
+}
+/* .ring3{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 257px;
+  right: 94px;
+  background: linear-gradient(to bottom,#2B21AC,#2B21AC,#A36EC1);
+  -webkit-mask: radial-gradient(circle, transparent 23%, black 24%);
+  mask: radial-gradient(circle, transparent 23%, black 24%);
+  z-index:3;
+} */
+
+.ring3{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 257px;
+  right: 94px;
+  z-index:3;
+  background: linear-gradient(to bottom, #2B21AC, #A36EC1);
+}
+
+.ring3::before{
+  content:'';
+  position:absolute;
+  inset: 15px; /* controls thickness */
+  border-radius:50%;
+  background:#B788C2; /* match container background */
+}
+/* .ring4{
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 48px;
+  left: 318px;
+  background: linear-gradient(135deg,#6D64F8,#150986,#120792);
+  -webkit-mask: radial-gradient(circle, transparent 10%, black 12%);
+  mask: radial-gradient(circle, transparent 10%, black 12%);
+} */
+
+
+.ring4{
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 48px;
+  left: 318px;
+
+  background: linear-gradient(135deg,#6D64F8,#150986,#120792);
+}
+
+.ring4::before{
+  content:'';
+  position:absolute;
+  inset:9px; /* controls thickness */
+  border-radius:50%;
+  background:#4A3AA5; /* match container background */
+}
+
+/* SMART CHIP */
+.chip {
+  display: flex;
+  width: 30px;
+  height: 20px;
+  border-radius: 4px;
+  background: rgba(211, 211, 211, 0.6);
+  overflow: hidden;
+  opacity:0.5;
+  border: 1px solid #ffffff84;
+}
+
+/* LEFT & RIGHT COLUMNS */
+.leftCol,
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* CENTER COLUMN (bigger) */
+.center {
+  flex: 2;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #ffffff;
+  position: relative;
+}
+
+/* ROWS INSIDE SIDE COLUMNS */
+.leftCol div,
+.rightCol div {
+  flex: 1;
+  border-bottom: 1px solid #ffffff;
+}
+
+/* REMOVE LAST ROW BORDER */
+.leftCol div:last-child,
+.rightCol div:last-child {
+  border-bottom: none;
+}
+
+/* SMALL DOT IN CENTER */
+.center::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  position: absolute;
+  top: 25%;
+  left: 17%;
+}
+
+.top{
+  display: flex;
+  justify-content: space-between; /* left + right */
+  align-items: center;
+}
+.visa{
+  width:50px
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Navbar -->
+  <div class="nav">
+  
+    <div class="logo"><img src="saturn.png" alt="logo">cashfly</div>
+  
+    <div class="nav-links">
+      <a href="#">About</a>
+      <a href="#">Product</a>
+      <a href="#">Pricing</a>
+      <a href="#" class="signup">Sign up</a>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <!-- Left -->
+    <div class="left">
+      <div class="tag">💰 START SAVING YOUR MONEY</div>
+
+      <h1>Payments<br>have never<br>been easier</h1>
+
+      <p>
+        Discover the easiest way to manage your personal finances.<br>
+        Save, analyse, invest, withdraw, send and receive money all<br>
+        over the world with no limits!
+      </p>
+
+      <div class="buttons">
+        <button class="btn primary">Get started</button>
+        <button class="btn secondary">Download App <span><i class="fa-solid fa-download"></i></span></button>
+      </div>
+      <P>Learn more about digital banking <u>here</u></P>
+    </div>
+
+    <!-- Right -->
+      <div class="right">
+      <div class="card-effect">
+      <div class="card card1">
+        <div class="top">
+        <div class="chip">
+            <div class="leftCol"> 
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+            <div class="center"></div>
+            <div class="rightCol">
+              <div></div>
+              <div></div>
+              <div></div>
+            </div> 
+          </div> 
+          <img class="visa" src="https://raw.githubusercontent.com/dasShounak/freeUseImages/main/Visa-Logo-PNG-Image.png" alt="'logo">
+      </div>
+     
+        <div class="number">3516 8643 7614 9242</div>
+        <div class="card-footer">
+          <div class="card-holder">
+            <span class="label">Card Holder:</span>
+            <span class="value">Joshua Cash</span>
+          </div>
+          <div class="expiry">
+            <span class="label">Expires</span>
+            <span class="value">11/27</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+      <div class="card card2">
+        <div class="top">
+        <div class="chip">
+              <div class="leftCol"> 
+                <div></div>
+                <div></div>
+                <div></div>
+              </div>
+              <div class="center"></div>
+              <div class="rightCol">
+                <div></div>
+                <div></div>
+                <div></div>
+              </div>
+            </div>
+            <img class="visa" src="https://raw.githubusercontent.com/dasShounak/freeUseImages/main/Visa-Logo-PNG-Image.png" alt="'logo">
+          </div>
+     
+        <div class="number">5136 7541 0873 0029</div>
+        <div class="card-footer">
+          <div class="card-holder">
+            <span class="label">Card Holder:</span>
+            <span class="value">Sarah Gold</span>
+          </div>
+          <div class="expiry">
+            <span class="label">Expires</span>
+            <span class="value">09/24</span>
+          </div>
+        </div>
+      </div>
+    </div> 
+  </div>
+
+  <!-- Glow -->
+  <div class="circle c1"></div>
+  <div class="circle c2"></div>
+  <div class="circle c22"></div>
+  <div class="circle c3"></div>
+  <div class="circle c4"></div>
+  <div class="circle c5"></div>
+  <div class="circle c6"></div>
+  <div class="circle c7"></div>
+  <div class="ring1"></div>
+  <div class="ring2"></div>
+  <div class="ring3"></div>
+  <div class="ring4"></div>
+</div>
+</body>
+</html>

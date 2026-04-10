@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<title>Apple Card UI</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#01E37F;
+}
+
+/* Main wrapper */
+.wrapper{
+  position:relative;
+  width:700px;
+}
+
+/* Right white card */
+.details{
+  background:#fff;
+  padding:60px 40px 120px 240px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.details h2{
+  font-size:22px;
+  color:#333;
+  margin-bottom:10px;
+}
+
+/* Price */
+.price{
+  font-size:40px;
+  color:#ff4d4d;
+  margin:10px 0;
+}
+
+.price span{
+  font-size:16px;
+  color:#ff4d4d;
+  margin-right:5px;
+}
+
+/* small icons row */
+.apples{
+  display:flex;
+  width:200px;
+  /* gap:10px; */
+  /* margin:10px 0 20px; */
+  /* border:2px solid red; */
+  justify-content: left;
+  align-items: center;
+
+}
+
+.apples div{
+  /* flex:1; */
+  width:30px;
+  height:30px; 
+  padding: 5px;
+  /* border:2px solid pink; */
+}
+.apples img{
+  height:100%;
+  width:100%;
+}
+.apples div:hover {
+border:3px solid rgb(165, 221, 165);
+}
+ 
+/* 
+.c1{ 
+  background: url('https://pngimg.com/uploads/apple/apple_PNG12506.png');
+}
+.c2{background: url('https://pngimg.com/uploads/apple/apple_PNG12458.png')}
+.c3{background: url('https://pngimg.com/uploads/apple/apple_PNG12458.png')}
+.c4{background: url('https://pngimg.com/uploads/apple/apple_PNG12458.png')} */
+
+/* description */
+.desc{
+  font-size:13px;
+  color:#777;
+  line-height:1.6;
+  margin:20px 0px 20px 0px;
+}
+
+/* button */
+.btn{
+  background:#ff4d4d;
+  color:#fff;
+  padding:12px 25px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  letter-spacing:1px;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.4)
+}
+.btn:hover{
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.6)
+
+}
+
+/* Left image card */
+.preview{
+  position:absolute;
+  top:30px;
+  left:-60px;
+  width:260px;
+  background:#a3e635;
+  border-radius:6px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+ 
+}
+
+/* image */
+.preview img{
+  width:100%;
+  display:block;
+  margin-left: -30px;
+}
+
+/* top icons */
+.top-icons{
+  position:absolute;
+  top:10px;
+  left:10px;
+  right:10px;
+  display:flex;
+  justify-content:space-between;
+  color:#fff;
+  font-size:18px;
+}
+
+/* thumbnails */
+.thumbs{
+  display:flex;
+  background:#fff;
+  padding:10px 20px 10px 20px;
+}
+
+
+/* .thumbs img:first-child(){
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+} */
+.thumbs img{
+  width:100%;
+  padding:3px 10px 3px 10px;
+  background:#fff;
+  border: 1px solid green;
+  margin:2px;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <!-- Left Image Card -->
+  <div class="preview">
+    <div class="top-icons">
+      <span><i class="fa-solid fa-share-nodes"></i></span>
+      <span><i class="fa-regular fa-heart"></i></span>
+    </div>
+
+    <img src="https://pngimg.com/uploads/apple/small/apple_PNG12507.png" alt="gala apples closeup view">
+
+    <div class="thumbs">
+      <img src="https://t3.ftcdn.net/jpg/06/02/10/52/360_F_602105230_s0tKRhrNaYPmMQbOl5ImwfalRqiWkj0y.jpg" class="image-border" alt="gala apples">
+      <img src="https://pngimg.com/uploads/apple/apple_PNG12506.png" class="image-border" alt="fresh apple">
+      <img src="https://pngimg.com/uploads/apple/small/apple_PNG12484.png" class="image-border"  alt="close view of apple">
+      <img src="https://pngimg.com/d/apple_PNG12401.png" class='image-border'  alt="cut view of apple">
+    </div>
+  </div>
+
+  <!-- Right Details -->
+  <div class="details">
+    <h2>Delicious Apples</h2>
+
+    <div class="price">
+      <span>Rs</span>7.93
+    </div>
+
+    <div class="apples">
+      <div class="c1"><img src="https://pngimg.com/uploads/apple/apple_PNG12506.png" alt="green apple"></div>
+      <div class="c2"><img src="https://i.pinimg.com/736x/19/c4/32/19c43288e2f6a6658c66a6aff8ff6a97.jpg" alt="yellow apple"> </div>
+      <div class="c3"><img src="https://i.pinimg.com/736x/24/f9/2c/24f92c3070a6d857e90d6b6bf347fdf3.jpg" alt="red apple"></div>
+      <div class="c4"><img src="https://png.pngtree.com/png-vector/20250306/ourmid/pngtree-vibrant-yellow-apple-with-a-smooth-glossy-finish-and-sweet-flavor-png-image_15726833.png" alt='orange apple'></div>
+     
+    </div>
+
+    <div class="desc">
+      <p>Select</p>
+      <ul>
+          <li> Apples are nutritious</li>
+          <li> Apples may be good for weight loss</li> 
+          <li> Apples may be good for heart health</li>
+          <li> They're linked to a lower risk of diabetes</li>
+      </ul>
+ 
+    </div>
+
+    <button class="btn">ADD TO CART</button>
+  </div>
+
+</div>
+
+</body>
+</html>
